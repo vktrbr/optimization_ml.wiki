@@ -1,1 +1,1 @@
-Welcome to the optimization_ml wiki!
+Optimization in ML wiki
